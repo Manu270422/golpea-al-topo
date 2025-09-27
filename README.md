@@ -45,8 +45,8 @@ WHACK-A-MOLE/
 
 1. **Clonar el repositorio**  
    ```bash
-   git clone https://github.com/Manu270422/whack-a-mole-pro.git
-   cd whack-a-mole-pro
+   git clone https://github.com/Manu270422/golpea-al-topo.git
+   cd golpea-al-topo
    ```
 
 2. **Abrir el juego**  
@@ -67,7 +67,7 @@ WHACK-A-MOLE/
 2. Ir a **Settings → Pages → Branch → main → / (root)**.  
 3. Tu juego quedará disponible en:  
    ```
-   https://manu270422.github.io/whack-a-mole-pro/
+   https://manu270422.github.io/golpea-al-topo/
    ```
 
 ---
